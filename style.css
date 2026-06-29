@@ -1,0 +1,153 @@
+/* First Testimonial Card */
+.first {
+    position: relative;
+    width: 30%;
+    background-color: #1E1E1E;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.first-description {
+    padding: 10px;
+    color: white;
+}
+
+.pointer {
+    position: absolute;
+    rotate: 45deg;
+    bottom: -8px;
+    left: 52px;
+    width: 25px;
+    height: 25px;
+    background-color: #1E1E1E;
+}
+
+.user-container {
+    display: flex;
+    align-items: center;
+}
+
+.user > * {
+    margin: 10px;
+}
+
+.user-container img {
+    padding: 15px;
+    width:100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.name {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* Second Testimonial Card */
+.second {
+    width: 35%;
+    border-radius: 20px;
+    border: 1px solid black;
+    margin-top: 20px;
+}
+
+.second-description {
+    padding: 10px;
+}
+
+/* Third Testimonial Card */
+.third {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 50%;
+}
+
+.third > * {
+    border-radius: 20px;
+}
+
+.user-img {
+    width: 25%;
+    height: 239px;
+    margin-right: 10px;
+    background-image: url("img/moi.JPG");
+    background-position: center;
+    background-size: contain;
+    background-repeat: repeat;
+}
+
+.review-container {
+    width: 75%;
+    background-color: #1E1E1E;
+}
+
+.stars {
+    display: inline-block;
+}
+
+.stars img {
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+}
+
+.full {
+    padding: 15px;
+}
+
+.full .name {
+    font-size: 25px;
+    color: white;
+    margin: 0;
+}
+
+.full .job {
+    font-size: 18px;
+    color: grey;
+}
+
+.full .third-description {
+    font-size: 18px;
+    color: white;
+}
+
+/* Fourth Testimonial Card */
+.fourth {
+    width: 50%;
+    margin-top: 20px;
+    border-radius: 20px;
+    border: 1px solid #1E1E1E;
+}
+
+.pictures{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.pictures .arrow {
+    width: 40px;
+    height: 40px;
+}
+
+.fourth p {
+    padding-left: 150px;
+    padding-right: 150px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.side {
+    width: 60px;
+    height: 60px;
+    opacity: 0.5;
+}
